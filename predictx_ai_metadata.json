@@ -1,0 +1,12 @@
+{
+    "threshold": 0.8260505795478821,
+    "features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Type_L",
+        "Type_M"
+    ]
+}
