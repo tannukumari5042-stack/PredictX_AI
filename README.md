@@ -42,15 +42,14 @@ The system provides a data-driven approach to predictive maintenance and helps u
 
 🛠️ Technologies Used
 
-Technology| Purpose
-Python| Core programming language
-Pandas| Data manipulation
-NumPy| Numerical computation
-Scikit-learn| Machine learning
-Streamlit| Interactive dashboard
-Matplotlib| Data visualization
-Seaborn| Statistical visualization
-Jupyter Notebook| Model development and analysis
+- Python: Core programming language
+- Pandas: Data manipulation and analysis
+- NumPy: Numerical computations
+- Scikit-learn: Machine learning
+- Streamlit: Interactive dashboard development
+- Matplotlib: Data visualization
+- Seaborn: Statistical data visualization
+- Jupyter Notebook: Model development and analysis
 
 ---
 
@@ -59,31 +58,18 @@ Jupyter Notebook| Model development and analysis
 PredictX_AI/
 │
 ├── PredictX_AI.ipynb
-│   └── Machine learning development and analysis
-│
 ├── app.py
-│   └── Streamlit dashboard application
-│
 ├── AI2020.csv
-│   └── Dataset used in the project
-│
 ├── predict_ai_metadata.json
-│   └── Model-related metadata
-│
 ├── predict_ai_model.json
-│   └── Saved model information
-│
 ├── predict_ai_model.pkl
-│   └── Trained model file
-│
 ├── requirements.txt
-│   └── Project dependencies
-│
+├── README.md
 ├── .gitignore
-│   └── Files excluded from version control
 │
-└── README.md
-    └── Project documentation
+└── screenshots/
+    ├── dashboard.png
+    └── prediction.png
 
 ---
 
