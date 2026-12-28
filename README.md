@@ -135,8 +135,8 @@ Dashboard Screenshots:
 ### 1. Main Dashboard
 ![Main Dashboard](screenshots/dashboard.png)
 
-### 2. Prediction 
-![Prediction](screenshots/prediction.png)
+### 2. Prediction Dashboard
+![Prediction Dashboard](screenshots/prediction.png)
 
 ### 3. Prediction Results
 ![Prediction Results](screenshots/predresult.png)
